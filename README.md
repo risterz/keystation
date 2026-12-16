@@ -6,11 +6,14 @@
 Type, click, or tap to hear real recorded press-and-release switch sounds, compare switches side by side, and customize keycap sets.</p>
 
 <p>
-  <img src="https://img.shields.io/badge/Zero_Dependencies-HTML_%2F_CSS_%2F_JS-ff893e?style=flat-square" alt="Zero Dependencies: HTML / CSS / JS" />
+  <a href="https://keystation.pages.dev"><img src="https://img.shields.io/badge/Live_Demo-keystation.pages.dev-ff893e?style=flat-square" alt="Live Demo: keystation.pages.dev" /></a>
+  <img src="https://img.shields.io/badge/Zero_Dependencies-HTML_%2F_CSS_%2F_JS-272a2d?style=flat-square" alt="Zero Dependencies: HTML / CSS / JS" />
   <img src="https://img.shields.io/badge/Audio-Web_Audio_API-41464b?style=flat-square" alt="Web Audio API" />
   <img src="https://img.shields.io/badge/Layout-65%25_ANSI_%2B_Mobile-292f3a?style=flat-square" alt="65% ANSI + Mobile" />
   <img src="https://img.shields.io/badge/Audio_Assets-CC_BY_4.0-345a51?style=flat-square" alt="Audio Assets CC BY 4.0" />
 </p>
+
+<p><strong><a href="https://keystation.pages.dev">Try Keystation Live →</a></strong></p>
 
 </div>
 
